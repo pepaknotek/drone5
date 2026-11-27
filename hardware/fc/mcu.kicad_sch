@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "a62b4caf-3e55-4b9d-9577-bd4d656831f9")
+	(uuid "15c8e357-a76b-45b8-a2c3-a1916ddcf488")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:C"
@@ -3929,7 +3929,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32F405RGTx"
+		(property "Value" "STM32F405RGT6"
 			(at 139.3033 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
