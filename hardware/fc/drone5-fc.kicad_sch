@@ -2,9 +2,239 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 8e8326a9-6c19-429e-9eda-3beaf0d59827)
+	(uuid "8e8326a9-6c19-429e-9eda-3beaf0d59827")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 163.83 36.83)
+		(size 86.36 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1e9b556f-5d5a-4574-9790-647db242b909")
+		(property "Sheetname" "mcu"
+			(at 163.83 36.1184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 163.83 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 24.13)
+		(size 101.6 97.79)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "25548c25-f8bf-4428-a67f-ad4f270382d4")
+		(property "Sheetname" "power"
+			(at 25.4 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 122.5046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 186.69 124.46)
+		(size 81.28 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "781de7e2-a876-4f99-8728-695cbf61d362")
+		(property "Sheetname" "connectors"
+			(at 186.69 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors.kicad_sch"
+			(at 186.69 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 135.89)
+		(size 63.5 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d724f1db-c588-46e1-bcb2-2fa89786b23c")
+		(property "Sheetname" "sensors"
+			(at 24.13 135.1784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 24.13 184.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 99.06 132.08)
+		(size 71.12 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e8fdc49b-cfc3-482c-8bee-cd7d4ce1d1a7")
+		(property "Sheetname" "osd"
+			(at 99.06 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "osd.kicad_sch"
+			(at 99.06 180.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827"
+					(page "5")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
