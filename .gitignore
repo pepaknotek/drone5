@@ -1,0 +1,18 @@
+# KiCad backups, caches and per-user files
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.lck
+~*.lck
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+# fab outputs (zip them per order, keep out of git)
+gerbers/
+*.zip
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
