@@ -1470,6 +1470,12 @@
 		(uuid "4f9ef3c9-a0a5-4fc9-8fd9-473653df139e")
 	)
 	(junction
+		(at 83.82 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54f2e3b4-3e14-46f0-b0e0-45e7052c6421")
+	)
+	(junction
 		(at 191.77 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2164,6 +2170,16 @@
 			(type default)
 		)
 		(uuid "e08ae8a1-3d9d-438f-92d4-34f56ce60eff")
+	)
+	(wire
+		(pts
+			(xy 83.82 132.08) (xy 83.82 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88b1382-7e47-4709-aa25-6fe36ee5c322")
 	)
 	(wire
 		(pts
@@ -3314,7 +3330,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "bfd5e6c9-8347-42b1-87c4-6f3c7f32d16f")
 		(property "Reference" "C17"
