@@ -8215,10 +8215,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8a4d1c1-4a97-4ca1-bf1a-03d5550a468c")
+			(uuid "a8a4d1c1-4a97-4ca1-bf1a-03d5550a468d")
 		)
 		(pin "2"
-			(uuid "4dddd92d-ccb3-4018-834e-2465819c1307")
+			(uuid "4dddd92d-ccb3-4018-834e-2465819c1308")
 		)
 		(instances
 			(project "drone5-fc"
@@ -8557,7 +8557,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "909d4e7b-56c9-4d0b-a8e2-749a5c7f1e55")
+			(uuid "909d4e7b-56c9-4d0b-a8e2-749a5c7f1e56")
 		)
 		(instances
 			(project "drone5-fc"
@@ -10809,7 +10809,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a096e0c8-7c26-48c1-bb86-f24bd10f3a72")
+			(uuid "a096e0c8-7c26-48c1-bb86-f24bd10f3a73")
 		)
 		(instances
 			(project "drone5-fc"
