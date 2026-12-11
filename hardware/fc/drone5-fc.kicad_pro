@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -665,7 +662,7 @@
         "uuid": "8e8326a9-6c19-429e-9eda-3beaf0d59827"
       }
     ],
-    "used_designators": "D1-5,#PWR1-22,C1-44,FB1-3,#FLG1-7,R1-24,J1,SW1-2,U1-9,Y1-2,TP1-2,L1-2,Q1-2,F1-2",
+    "used_designators": "D1-5,#PWR1-31,C1-45,FB1-3,#FLG1-8,R1-26,J1-4,SW1-2,U1-9,Y1-2,TP1-19,L1-2,Q1-2,F1-2,BZ1",
     "variants": []
   },
   "sheets": [
