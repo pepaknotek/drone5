@@ -262,6 +262,10 @@
   "erc": {
     "erc_exclusions": [
       [
+        "pin_to_pin|1206500|546100|025db0f8-ab9d-46d8-b10a-93377b8aabe5|909d4e7b-56c9-4d0b-a8e2-749a5c7f1e56|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/1e9b556f-5d5a-4574-9790-647db242b909",
+        "U2 pin 9 is the gyro's INT2/FSYNC/CLKIN pin. We don't use it, and the ICM-42688-P datasheet says to tie it to GND when unused"
+      ],
+      [
         "pin_to_pin|2032000|1346200|b16aa010-233b-4220-87bf-d32c3126027b|909d4e7b-56c9-4d0b-a8e2-749a5c7f1e56|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/1e9b556f-5d5a-4574-9790-647db242b909",
         "U4 pin 5 (baro SDO) to GND is also on purpose: it sets the I2C address to 0x76."
       ],
