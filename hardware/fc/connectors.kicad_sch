@@ -2466,6 +2466,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 41.91) (xy 189.23 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06177110-aa0e-484b-8d62-10421661b3dd")
+	)
+	(wire
+		(pts
 			(xy 64.77 109.22) (xy 69.85 109.22)
 		)
 		(stroke
@@ -2503,6 +2513,16 @@
 			(type default)
 		)
 		(uuid "2b7c5d56-0a80-4e2b-b78b-93affbd6ada4")
+	)
+	(wire
+		(pts
+			(xy 182.88 29.21) (xy 189.23 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c9ba645-9f80-4751-86e9-d66bf0a6e6a1")
 	)
 	(wire
 		(pts
@@ -2566,6 +2586,36 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 118.11) (xy 189.23 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41320256-c4da-4d8f-80a0-121c073f1022")
+	)
+	(wire
+		(pts
+			(xy 182.88 54.61) (xy 189.23 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447a0fc4-66a1-4ae4-8d61-664ef6db4a7d")
+	)
+	(wire
+		(pts
+			(xy 182.88 74.93) (xy 189.23 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4905e6d3-6c0a-4444-9859-a45717c7be45")
+	)
+	(wire
+		(pts
 			(xy 115.57 118.11) (xy 123.19 118.11)
 		)
 		(stroke
@@ -2626,6 +2676,26 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 82.55) (xy 189.23 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74b8a110-729c-4752-ac70-4b19c523deba")
+	)
+	(wire
+		(pts
+			(xy 182.88 22.86) (xy 189.23 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75c99e54-f80d-4dea-aa76-9fdda924e5d3")
+	)
+	(wire
+		(pts
 			(xy 121.92 54.61) (xy 121.92 55.88)
 		)
 		(stroke
@@ -2663,6 +2733,16 @@
 			(type default)
 		)
 		(uuid "79e5dad5-6db8-4148-86af-5ae3320c8a6e")
+	)
+	(wire
+		(pts
+			(xy 182.88 62.23) (xy 189.23 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d97819c-c2f4-431c-8186-51a64660aee1")
 	)
 	(wire
 		(pts
@@ -2786,6 +2866,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 35.56) (xy 189.23 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9c7849-0621-4f4c-aa2f-0ae2f76c6314")
+	)
+	(wire
+		(pts
 			(xy 115.57 30.48) (xy 119.38 30.48)
 		)
 		(stroke
@@ -2813,6 +2903,16 @@
 			(type default)
 		)
 		(uuid "ac0ef5bf-8a95-4518-8a23-e89982fa8b4a")
+	)
+	(wire
+		(pts
+			(xy 182.88 95.25) (xy 189.23 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08c185a-daaa-4173-b7a3-e7951b9d131d")
 	)
 	(wire
 		(pts
@@ -2876,6 +2976,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 68.58) (xy 189.23 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e35629-4fcf-4898-a878-0a0929f2f5cd")
+	)
+	(wire
+		(pts
 			(xy 119.38 54.61) (xy 119.38 49.53)
 		)
 		(stroke
@@ -2913,6 +3023,16 @@
 			(type default)
 		)
 		(uuid "d3c24286-87ca-4527-92f3-08c720391157")
+	)
+	(wire
+		(pts
+			(xy 182.88 102.87) (xy 189.23 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfd81ad3-46aa-46d4-a6b3-dd339d5cd7ff")
 	)
 	(wire
 		(pts
@@ -3016,6 +3136,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 110.49) (xy 189.23 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa6f9b91-3757-4d88-b323-25698caaa63a")
+	)
+	(wire
+		(pts
 			(xy 50.8 52.07) (xy 69.85 52.07)
 		)
 		(stroke
@@ -3023,6 +3153,16 @@
 			(type default)
 		)
 		(uuid "faea68d4-9ba7-4606-9063-f5ba740553b3")
+	)
+	(wire
+		(pts
+			(xy 182.88 88.9) (xy 189.23 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc3a935f-c26a-4bc4-a111-e6eeda3abc52")
 	)
 	(wire
 		(pts
@@ -3090,17 +3230,17 @@
 	)
 	(global_label "SWCLK"
 		(shape bidirectional)
-		(at 200.66 44.45 0)
+		(at 182.88 35.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "04baca8c-bfaa-47cc-a600-37bd5631ef16")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.9855 44.45 0)
+			(at 172.5545 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3108,23 +3248,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "SERVO1"
 		(shape input)
-		(at 170.18 86.36 0)
+		(at 182.88 102.87 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "07e499e3-9b4b-4a5b-8963-cb8a6ec7eef3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.4223 86.36 0)
+			(at 172.6377 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3132,7 +3272,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3258,17 +3398,17 @@
 	)
 	(global_label "TX5"
 		(shape input)
-		(at 170.18 46.99 0)
+		(at 182.88 82.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "342b25ff-08d0-4709-ba90-30b3896a96a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.5518 46.99 0)
+			(at 176.5082 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,23 +3416,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "SWDIO"
 		(shape bidirectional)
-		(at 200.66 41.91 0)
+		(at 182.88 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4200c4ab-b087-4182-b195-6dfd59396d89")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.6227 41.91 0)
+			(at 172.9173 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3300,7 +3440,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3330,17 +3470,17 @@
 	)
 	(global_label "TX6"
 		(shape input)
-		(at 170.18 49.53 0)
+		(at 182.88 95.25 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6ef41a9c-da81-4e9a-9ca6-cc5013eab480")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.5518 49.53 0)
+			(at 176.5082 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3348,7 +3488,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3402,17 +3542,17 @@
 	)
 	(global_label "MOTOR8"
 		(shape input)
-		(at 170.18 73.66 0)
+		(at 182.88 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "783b71d4-a145-434f-aa15-b2a721d1eb5c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.7247 73.66 0)
+			(at 172.3353 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3420,7 +3560,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3474,17 +3614,17 @@
 	)
 	(global_label "RX4"
 		(shape output)
-		(at 189.23 44.45 0)
+		(at 182.88 118.11 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "8d9d7f20-7b79-4d69-bd20-dabeddce144f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.9042 44.45 0)
+			(at 176.2058 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3632,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3522,17 +3662,17 @@
 	)
 	(global_label "MOTOR7"
 		(shape input)
-		(at 170.18 71.12 0)
+		(at 182.88 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "8f184e58-04cb-42ac-8d04-6056b400f7f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.7247 71.12 0)
+			(at 172.3353 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3540,7 +3680,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3666,17 +3806,17 @@
 	)
 	(global_label "RX5"
 		(shape output)
-		(at 189.23 46.99 0)
+		(at 182.88 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "9dce675d-cc9d-4b1c-8850-52d1d21975cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.9042 46.99 0)
+			(at 176.2058 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +3824,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3810,17 +3950,17 @@
 	)
 	(global_label "MOTOR6"
 		(shape input)
-		(at 170.18 68.58 0)
+		(at 182.88 62.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c9cb598b-3698-416a-b701-5f86764b5ec2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.7247 68.58 0)
+			(at 172.3353 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3828,23 +3968,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "MOTOR5"
 		(shape input)
-		(at 170.18 66.04 0)
+		(at 182.88 54.61 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "cccdc1a9-7969-46a0-a096-b0f1d12297a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.7247 66.04 0)
+			(at 172.3353 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3852,7 +3992,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3906,17 +4046,17 @@
 	)
 	(global_label "RSSI"
 		(shape output)
-		(at 189.23 58.42 0)
+		(at 182.88 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e9e5be34-691c-4134-81b7-d9b7ab8d9d48")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.509 58.42 0)
+			(at 175.601 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +4064,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3997,6 +4137,85 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "007f4244-9f5a-49a0-8b2a-c1ed67eedcf0")
+		(property "Reference" "TP25"
+			(at 191.77 57.6579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M6"
+			(at 191.77 60.1979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47b66a6a-c4c7-4cb8-9ae0-80b2224b17e3")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP25")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -4160,7 +4379,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 57.15 29.21 0)
+		(at 182.88 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4171,7 +4390,7 @@
 		(fields_autoplaced yes)
 		(uuid "19bd0cf9-c9e8-4df5-9cd2-c486ea386093")
 		(property "Reference" "#PWR024"
-			(at 57.15 33.02 0)
+			(at 182.88 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4182,7 +4401,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 57.15 24.13 0)
+			(at 182.88 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4192,7 +4411,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 57.15 29.21 0)
+			(at 182.88 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4203,7 +4422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 29.21 0)
+			(at 182.88 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4214,7 +4433,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 57.15 29.21 0)
+			(at 182.88 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4416,6 +4635,322 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
+		(at 189.23 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ec1a55e-576f-4654-b295-6c2b624ca1e3")
+		(property "Reference" "TP22"
+			(at 191.77 24.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP DIO"
+			(at 191.77 27.1779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7067fdd-0644-4936-82a1-e8285d067a80")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1faf1e0f-634f-4ff3-941a-6d1c878dbb93")
+		(property "Reference" "TP23"
+			(at 191.77 30.9879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP CLK"
+			(at 191.77 33.5279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c475b775-45f6-408b-a68f-5432ce35d319")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d7f9246-b0d6-4cc2-8a69-756115175e34")
+		(property "Reference" "TP27"
+			(at 191.77 70.3579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M8"
+			(at 191.77 72.8979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48b3ee0c-8d66-4496-9d43-173552ec7354")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "318663f5-116e-455e-9a53-05316b3cb264")
+		(property "Reference" "TP28"
+			(at 191.77 77.9779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "T5"
+			(at 191.77 80.5179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b07c7a5d-14b8-47aa-a24f-e08f930cf63a")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
 		(at 130.81 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -4566,6 +5101,85 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42a013af-8f8e-4667-b172-5b1a3033f03b")
+		(property "Reference" "TP29"
+			(at 191.77 90.6779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "T6"
+			(at 191.77 93.2179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd8a89ee-5a03-4b68-bb23-ce587ebe0d27")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP29")
 					(unit 1)
 				)
 			)
@@ -4887,6 +5501,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 182.88 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ed83768-e463-4da8-a13f-f72dc449b428")
+		(property "Reference" "#PWR033"
+			(at 182.88 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61eaf02a-67ee-43ab-b29d-ed0fb0d94886")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 74.93 156.21 0)
 		(unit 1)
@@ -4966,6 +5658,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6769f597-cbe1-4e6d-a736-1bea79db08a2")
+		(property "Reference" "TP"
+			(at 191.77 98.2979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SERVO1"
+			(at 191.77 100.8379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a69d023-c85b-4a7a-9fb4-ad8c945d2db9")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 128.27 186.69 0)
 		(unit 1)
@@ -5038,6 +5809,85 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d1d58b5-f6cc-4e1b-acee-7f2e783eb85c")
+		(property "Reference" "TP20"
+			(at 191.77 37.3379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G"
+			(at 191.77 39.8779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf4db7d8-7554-4d86-8610-77deb3ceef7e")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -5360,6 +6210,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c30cbdb-f098-4014-b788-30f2d0bde454")
+		(property "Reference" "TP26"
+			(at 191.77 64.0079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M7"
+			(at 191.77 66.5479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d8b10d5-2f06-44dd-bfee-03a4608b6ab7")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 81.28 173.99 0)
 		(unit 1)
@@ -5591,6 +6520,85 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a5e3267-bb44-4fc3-b418-b580e9634554")
+		(property "Reference" "TP31"
+			(at 191.77 113.5379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX4"
+			(at 191.77 116.0779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e08fd2c-fef2-487d-814b-34016d49e8d2")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP31")
 					(unit 1)
 				)
 			)
@@ -5831,6 +6839,85 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92bf5b03-642e-48f6-8cdf-498996435f29")
+		(property "Reference" "TP"
+			(at 191.77 84.3279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R5"
+			(at 191.77 86.8679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a8d763a-428e-4a5f-b52e-0791f6d7a735")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP")
 					(unit 1)
 				)
 			)
@@ -6232,6 +7319,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc857f1a-82e8-4ba8-b38a-9f6345d6b583")
+		(property "Reference" "TP30"
+			(at 191.77 105.9179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RSSI"
+			(at 191.77 108.4579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0a4667b-6d91-409f-95e0-87896a2343b5")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 50.8 87.63 0)
 		(unit 1)
@@ -6482,6 +7648,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e70b67ac-5b8b-448f-9184-e6de827718e7")
+		(property "Reference" "TP24"
+			(at 191.77 50.0379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M5"
+			(at 191.77 52.5779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05c8336b-ef16-48c9-bb2f-172f4c87b254")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
 		(at 50.8 49.53 0)
 		(unit 1)
@@ -6720,6 +7965,85 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e996874c-ecc3-475b-8bbf-43fd79bc56c6")
+		(property "Reference" "TP21"
+			(at 191.77 18.2879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 191.77 20.8279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 194.31 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd4c76a2-ef8a-4ebb-9410-275d88b404c1")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
+					(reference "TP21")
 					(unit 1)
 				)
 			)
