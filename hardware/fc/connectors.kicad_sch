@@ -5669,7 +5669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6769f597-cbe1-4e6d-a736-1bea79db08a2")
-		(property "Reference" "TP"
+		(property "Reference" "TP33"
 			(at 191.77 98.2979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5730,7 +5730,7 @@
 		(instances
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP")
+					(reference "TP33")
 					(unit 1)
 				)
 			)
@@ -6856,7 +6856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92bf5b03-642e-48f6-8cdf-498996435f29")
-		(property "Reference" "TP"
+		(property "Reference" "TP32"
 			(at 191.77 84.3279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6917,7 +6917,7 @@
 		(instances
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP")
+					(reference "TP32")
 					(unit 1)
 				)
 			)
