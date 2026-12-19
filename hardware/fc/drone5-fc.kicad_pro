@@ -260,7 +260,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|2032000|1346200|b16aa010-233b-4220-87bf-d32c3126027b|909d4e7b-56c9-4d0b-a8e2-749a5c7f1e56|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/1e9b556f-5d5a-4574-9790-647db242b909",
+        "U4 pin 5 (baro SDO) to GND is also on purpose: it sets the I2C address to 0x76."
+      ],
+      [
+        "pin_to_pin|838200|1320800|e89b4753-9e79-435a-ab07-95109e418aec|bc4f44eb-1696-4ccc-acc2-cba52e807f45|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/25548c25-f8bf-4428-a67f-ad4f270382d4",
+        "U3 pins 3 and 7 (flash /WP and /HOLD) are tied to +3V3 on purpose, the guide says to. Those pins can be inputs or data pins in quad mode, so the symbol calls them \"Bidirectional\", and ERC just finds it unusual to tie one to a power output. It's correct."
+      ],
+      [
+        "pin_to_pin|838200|1346200|0235ee26-0b7f-4c43-9fa0-a71adeca33e0|bc4f44eb-1696-4ccc-acc2-cba52e807f45|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/d724f1db-c588-46e1-bcb2-2fa89786b23c|/8e8326a9-6c19-429e-9eda-3beaf0d59827/25548c25-f8bf-4428-a67f-ad4f270382d4",
+        "U3 pins 3 and 7 (flash /WP and /HOLD) are tied to +3V3 on purpose, the guide says to. Those pins can be inputs or data pins in quad mode, so the symbol calls them \"Bidirectional\", and ERC just finds it unusual to tie one to a power output. It's correct."
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -662,7 +675,7 @@
         "uuid": "8e8326a9-6c19-429e-9eda-3beaf0d59827"
       }
     ],
-    "used_designators": "#FLG1-8,#PWR1-33,BZ1,C1-45,D1-7,F1-2,FB1-3,J1-4,L1-2,Q1-2,R1-26,SW1-2,TP1-31,U1-9,Y1-2",
+    "used_designators": "#FLG1-10,#PWR1-33,BZ1,C1-45,D1-7,F1-2,FB1-3,J1-4,L1-2,Q1-2,R1-26,SW1-2,TP1-31,U1-9,Y1-2",
     "variants": []
   },
   "sheets": [

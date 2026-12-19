@@ -3290,6 +3290,12 @@
 		(uuid "c53bd9bd-f772-4b05-ad2b-044b4bc69d4c")
 	)
 	(junction
+		(at 252.73 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c61e755f-9066-492c-9c4d-9dccc1b5da97")
+	)
+	(junction
 		(at 191.77 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3402,6 +3408,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fda05c7a-ae8a-4b2b-b988-bcad30fa8be8")
+	)
+	(junction
+		(at 266.7 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "feec8eb7-c44b-439c-94ec-722a88794cb6")
 	)
 	(no_connect
 		(at 200.66 82.55)
@@ -3523,7 +3535,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 78.74) (xy 247.65 78.74)
+			(xy 245.11 78.74) (xy 257.81 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4733,7 +4745,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 30.48) (xy 264.16 30.48)
+			(xy 261.62 30.48) (xy 270.51 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4917,7 +4929,7 @@
 	)
 	(global_label "10V_OUT"
 		(shape output)
-		(at 264.16 30.48 0)
+		(at 270.51 30.48 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4927,7 +4939,7 @@
 		)
 		(uuid "6c72a029-7708-4732-934e-7c7e791d4fb7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.249 30.48 0)
+			(at 281.599 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4941,7 +4953,7 @@
 	)
 	(global_label "5V_OUT"
 		(shape output)
-		(at 247.65 78.74 0)
+		(at 257.81 78.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4951,7 +4963,7 @@
 		)
 		(uuid "91e9f10e-3429-4895-9035-0addf1e48e0f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.5295 78.74 0)
+			(at 267.6895 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7002,6 +7014,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 252.73 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71a01254-493a-44d5-83c5-5c1bea960553")
+		(property "Reference" "#FLG09"
+			(at 252.73 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 252.73 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 252.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d739f370-3ff6-4aad-9f0f-2c4c8f3938fe")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/25548c25-f8bf-4428-a67f-ad4f270382d4"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 81.28 31.75 0)
 		(unit 1)
@@ -7507,6 +7597,84 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/25548c25-f8bf-4428-a67f-ad4f270382d4"
 					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 266.7 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92dc9234-3803-4ae2-b7c0-98387fec545a")
+		(property "Reference" "#FLG010"
+			(at 266.7 28.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 266.7 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 266.7 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf90193c-9c25-4e53-9f3b-b53bc8afa857")
+		)
+		(instances
+			(project "drone5-fc"
+				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/25548c25-f8bf-4428-a67f-ad4f270382d4"
+					(reference "#FLG010")
 					(unit 1)
 				)
 			)
