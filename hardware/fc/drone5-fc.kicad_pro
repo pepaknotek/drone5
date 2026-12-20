@@ -614,7 +614,7 @@
         "pattern": "*5V_OUT"
       },
       {
-        "netclass": "Default",
+        "netclass": "USB",
         "pattern": "*USB_D*"
       }
     ]
