@@ -2596,26 +2596,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 54.61) (xy 189.23 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "447a0fc4-66a1-4ae4-8d61-664ef6db4a7d")
-	)
-	(wire
-		(pts
-			(xy 182.88 74.93) (xy 189.23 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4905e6d3-6c0a-4444-9859-a45717c7be45")
-	)
-	(wire
-		(pts
 			(xy 115.57 118.11) (xy 123.19 118.11)
 		)
 		(stroke
@@ -2733,16 +2713,6 @@
 			(type default)
 		)
 		(uuid "79e5dad5-6db8-4148-86af-5ae3320c8a6e")
-	)
-	(wire
-		(pts
-			(xy 182.88 62.23) (xy 189.23 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d97819c-c2f4-431c-8186-51a64660aee1")
 	)
 	(wire
 		(pts
@@ -2973,16 +2943,6 @@
 			(type default)
 		)
 		(uuid "c7551070-19a3-47dd-aad8-2502d3f3d348")
-	)
-	(wire
-		(pts
-			(xy 182.88 68.58) (xy 189.23 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7e35629-4fcf-4898-a878-0a0929f2f5cd")
 	)
 	(wire
 		(pts
@@ -3540,30 +3500,6 @@
 			)
 		)
 	)
-	(global_label "MOTOR8"
-		(shape input)
-		(at 182.88 74.93 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "783b71d4-a145-434f-aa15-b2a721d1eb5c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.3353 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "5V_OUT"
 		(shape input)
 		(at 63.5 121.92 180)
@@ -3657,30 +3593,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "MOTOR7"
-		(shape input)
-		(at 182.88 68.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8f184e58-04cb-42ac-8d04-6056b400f7f9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.3353 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -3948,54 +3860,6 @@
 			)
 		)
 	)
-	(global_label "MOTOR6"
-		(shape input)
-		(at 182.88 62.23 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c9cb598b-3698-416a-b701-5f86764b5ec2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.3353 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MOTOR5"
-		(shape input)
-		(at 182.88 54.61 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cccdc1a9-7969-46a0-a096-b0f1d12297a8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.3353 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "5V_OUT"
 		(shape input)
 		(at 59.69 165.1 180)
@@ -4137,85 +4001,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 189.23 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "007f4244-9f5a-49a0-8b2a-c1ed67eedcf0")
-		(property "Reference" "TP25"
-			(at 191.77 57.6579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M6"
-			(at 191.77 60.1979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 194.31 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 189.23 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47b66a6a-c4c7-4cb8-9ae0-80b2224b17e3")
-		)
-		(instances
-			(project "drone5-fc"
-				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP25")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4786,85 +4571,6 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "TP23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 189.23 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2d7f9246-b0d6-4cc2-8a69-756115175e34")
-		(property "Reference" "TP27"
-			(at 191.77 70.3579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M8"
-			(at 191.77 72.8979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 194.31 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 189.23 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48b3ee0c-8d66-4496-9d43-173552ec7354")
-		)
-		(instances
-			(project "drone5-fc"
-				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP27")
 					(unit 1)
 				)
 			)
@@ -6204,85 +5910,6 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "TP12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 189.23 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7c30cbdb-f098-4014-b788-30f2d0bde454")
-		(property "Reference" "TP26"
-			(at 191.77 64.0079 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M7"
-			(at 191.77 66.5479 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 194.31 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 189.23 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d8b10d5-2f06-44dd-bfee-03a4608b6ab7")
-		)
-		(instances
-			(project "drone5-fc"
-				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -7642,85 +7269,6 @@
 			(project "drone5-fc"
 				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 189.23 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e70b67ac-5b8b-448f-9184-e6de827718e7")
-		(property "Reference" "TP24"
-			(at 191.77 50.0379 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M5"
-			(at 191.77 52.5779 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 194.31 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 189.23 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05c8336b-ef16-48c9-bb2f-172f4c87b254")
-		)
-		(instances
-			(project "drone5-fc"
-				(path "/8e8326a9-6c19-429e-9eda-3beaf0d59827/781de7e2-a876-4f99-8728-695cbf61d362"
-					(reference "TP24")
 					(unit 1)
 				)
 			)
