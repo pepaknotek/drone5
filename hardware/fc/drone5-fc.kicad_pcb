@@ -2390,7 +2390,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "29f9716e-0c33-41ef-9f1f-c96674a37de0")
-		(at 263.5 66.5)
+		(at 104.8 85.2)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C45"
@@ -2715,7 +2715,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "31805396-f5e9-4027-bf07-bf3646ee945a")
-		(at 223.78 35.7)
+		(at 82.6 94.7)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP12"
@@ -3365,7 +3365,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "46c00fac-0f59-4493-92f6-f1f8339a5fc8")
-		(at 259 63)
+		(at 108.1 85.2)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB3"
@@ -3523,7 +3523,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "46de7684-1fd9-492d-bdb7-9ec4e92e398a")
-		(at 211 36.5)
+		(at 82.6 107.5)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP4"
@@ -4368,7 +4368,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "487594fb-f72d-4800-a3f5-291722618db3")
-		(at 211 48)
+		(at 82.6 102.5)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP6"
@@ -6050,7 +6050,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "6f5206fe-093d-484d-ae23-72caf526b47b")
-		(at 199 25)
+		(at 82.6 89.7)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP13"
@@ -7644,13 +7644,13 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "7356947c-1d10-4e91-95bc-8f7690d19c0f")
-		(at 266.5 54)
+		(at 102.9 82.8)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP8"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "3601a30c-88c3-4914-86ba-7fb5c2ebc345")
+			(uuid "16d07394-1594-4981-9787-e88c7b94d4b1")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -7661,7 +7661,7 @@
 		(property "Value" "G"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "e91a7c6c-3f65-43b9-ad07-3817622e0db5")
+			(uuid "e7b45bd5-c5e3-4018-8540-40602d66bded")
 			(effects
 				(font
 					(size 1 1)
@@ -7674,7 +7674,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d326abac-b2a9-47b2-8c4a-280bc0449e59")
+			(uuid "56af1bb8-6935-49c1-afe8-59f0d539e395")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7687,7 +7687,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "504123d2-70f3-48a6-ba5f-a6c53763a78d")
+			(uuid "0c5b4fbe-fbe6-41d5-8e8b-91709ae18234")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8461,13 +8461,13 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "78d10aa1-92f4-4d6f-aa8e-c67ee1a9781a")
-		(at 269.5 58.5)
+		(at 107.9 82.8)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP10"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "d2583ddf-a630-4279-8fc1-379aeb271ec3")
+			(uuid "136e21c3-5261-453f-89ff-146f651108da")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -8478,7 +8478,7 @@
 		(property "Value" "CC"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "06f30646-d167-493a-b071-415e048f7fe4")
+			(uuid "df860518-431b-4251-91f1-109d44ba74df")
 			(effects
 				(font
 					(size 1 1)
@@ -8491,7 +8491,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "94a5971a-477f-46c6-b32e-bedbe50ec3d3")
+			(uuid "b6fb9e0f-d05a-475c-9fd4-a7065e9f823a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8504,7 +8504,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8ed8ca5-d328-4012-930c-a5a237b4d08b")
+			(uuid "a1b59ef6-1b53-41d1-a9f3-5f0684bde792")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9436,7 +9436,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "88786a50-76ef-44b4-bece-bf7701a7b959")
-		(at 210.5 28.6)
+		(at 82.6 110)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP3"
@@ -12789,7 +12789,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "b89919f8-5cd1-4cf6-8dc6-f32690d95330")
-		(at 211 42.5)
+		(at 82.6 105)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP5"
@@ -12956,13 +12956,13 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "bb348f27-5951-475a-a081-abaafb7bba91")
-		(at 266 58.5)
+		(at 105.4 82.8)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP7"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "872fe3dc-c5f4-4a45-be78-ebe56f3da04d")
+			(uuid "468573d4-4f64-4723-9051-61fd517c1537")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -12973,7 +12973,7 @@
 		(property "Value" "CAM 5V"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "d27c4e30-4fd6-4c47-ba4c-99111be94ce6")
+			(uuid "1ccc44b3-d5e2-4335-b53a-5ed472a15564")
 			(effects
 				(font
 					(size 1 1)
@@ -12986,7 +12986,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "820b8153-8074-4df9-a856-2fb60eea45c0")
+			(uuid "f58bf8ce-c0f1-44ee-be4b-2524ed2841c5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12999,7 +12999,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ff29a737-bacd-4801-b1df-128eb0510c93")
+			(uuid "62e008a1-8e5b-4492-b467-cad1e86fcec7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13439,7 +13439,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "cb650456-a003-48d0-b165-4c3c8adf24a5")
-		(at 223.78 32.15)
+		(at 82.6 92.2)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP11"
@@ -14439,7 +14439,7 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "dbc430a7-5398-4ac8-808f-28ab6fbf46f0")
-		(at 200 30)
+		(at 82.6 97.2)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP14"
@@ -15217,11 +15217,11 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "eb38fd32-7ee4-43b0-975c-8a737fc9a3f7")
-		(at 90.85 84.8 90)
+		(at 92.4 82.95 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C41"
-			(at 0 -1.68 90)
+			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(uuid "63cbd9b6-d75f-4f3d-9121-27128951ef43")
 			(effects
@@ -15232,7 +15232,7 @@
 			)
 		)
 		(property "Value" "10uF 16V"
-			(at 0 1.68 90)
+			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "56e59325-bca1-430f-83f6-0b2d5c5ac3c1")
 			(effects
@@ -15243,7 +15243,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0848fae-23f2-4056-b322-0f160df4bad4")
@@ -15254,7 +15254,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d82aa6e-e715-4286-ad20-e170680aacc7")
@@ -15265,7 +15265,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d791fd1b-bcb5-4756-8751-21117334da9d")
@@ -15289,16 +15289,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fc3333a9-55b3-42c3-81ce-1704c22f055b")
-		)
-		(fp_line
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
@@ -15307,6 +15297,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "7e0ffda7-4779-4f49-bad7-a630182e65a0")
+		)
+		(fp_line
+			(start -0.261252 -0.735)
+			(end 0.261252 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fc3333a9-55b3-42c3-81ce-1704c22f055b")
 		)
 		(fp_rect
 			(start -1.7 -0.98)
@@ -15331,7 +15331,7 @@
 			(uuid "93aef3e0-4de9-4acc-af39-0715f54f5f0e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "5511aab6-5d14-401c-aed6-715b75572c6f")
 			(effects
@@ -15342,7 +15342,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15351,7 +15351,7 @@
 			(uuid "dbd93f8a-6816-4a8f-8b73-e8ba99a40b88")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15375,7 +15375,7 @@
 	(footprint "Inductor_SMD:L_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ec3f14d6-7809-48ce-8cd8-73701238fbe4")
-		(at 89.05 84.8 90)
+		(at 91.15 85.65 90)
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB2"
@@ -15700,13 +15700,13 @@
 	(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm"
 		(layer "F.Cu")
 		(uuid "f3f43226-1648-4cf3-a08e-03835126cf66")
-		(at 269.5 54)
+		(at 100.4 82.8)
 		(descr "SMD rectangular pad as test Point, square 1.5mm side length")
 		(tags "test point SMD pad rectangle square")
 		(property "Reference" "TP9"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
-			(uuid "5f72dd9d-cb9c-479d-97b2-a088e8a90bd8")
+			(uuid "d3632b5b-30fa-4afc-a9bd-590ba7ef89f5")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -15717,7 +15717,7 @@
 		(property "Value" "VIN"
 			(at 0 1.75 0)
 			(layer "F.Fab")
-			(uuid "7f6cb735-56df-4a42-bd7a-22c191d920e2")
+			(uuid "a3141199-f36b-4cec-a139-0ca6ab0e991d")
 			(effects
 				(font
 					(size 1 1)
@@ -15730,7 +15730,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1074033e-ccfc-4e39-982b-92be18374823")
+			(uuid "f01878a4-134b-46b0-82c2-006d2a0e2d6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15743,7 +15743,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "51427f3a-01eb-4811-9336-5eccf21734ab")
+			(uuid "5873920a-5a77-448b-aeb7-e338a7bfbef6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28234,6 +28234,29 @@
 			)
 		)
 	)
+	(gr_poly
+		(pts
+			(xy 113.95 90.25) (xy 114.95 88.75) (xy 115.95 90.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "8a0180c1-694c-4cca-9253-82a98d863fdf")
+	)
+	(gr_rect
+		(start 114.7 90.3)
+		(end 115.2 91.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "79dab236-c8c8-4d45-9019-4f2f23999948")
+	)
 	(gr_rect
 		(start 118.75 118.75)
 		(end 81.25 81.25)
@@ -28246,6 +28269,19 @@
 		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "a9797eea-31b9-40fe-92e6-3881e4cd555e")
+	)
+	(gr_text "FRONT"
+		(at 113 92.5 0)
+		(layer "F.SilkS")
+		(uuid "ef75efa2-ee92-46ca-8099-ddd4b15f87ed")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
 	)
 	(embedded_fonts no)
 )
